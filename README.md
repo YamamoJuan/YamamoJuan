@@ -1,17 +1,54 @@
-<h1 align="center">Hi 👋, I'm Yamamo Juan</h1>
-<h3 align="center">!</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yamamojuan&label=Profile%20views&color=0e75b6&style=flat" alt="yamamojuan" /> </p>
+# Yamamo Juan
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/yamamojuan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yamamojuan" height="30" width="40" /></a>
-<a href="https://discord.gg/CTKqBDNuYS" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="CTKqBDNuYS" height="30" width="40" /></a>
-</p>
+Information Technology Student · Developer
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+Indonesia
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=yamamojuan&show_icons=true&locale=en&layout=compact" alt="yamamojuan" /></p>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yamamojuan&" alt="yamamojuan" /></p>
+---
+
+I'm an Information Technology undergraduate with a vocational background in Computer and Network Engineering. I build backend services, applied AI pipelines, and security-minded tools, mostly in Go, Python, and TypeScript. I care about understanding how systems work beneath the abstraction and turning that understanding into clean, reliable software.
+
+---
+
+### Selected Work
+
+**[Kas-AI](https://github.com/YamamoJuan/kas-ai)** · `Python` `FAISS` `Streamlit`
+
+Document RAG assistant that answers questions from uploaded PDFs with grounded, page-level citations, built as a plain retrieval pipeline without LangChain.
+
+**[QRIS Lab](https://github.com/YamamoJuan/qris-lab)** · `TypeScript` `Node.js`
+
+CLI for decoding, comparing, and structurally validating Indonesian QRIS (EMVCo MPM) payloads, including CRC checks.
+
+**[Chatter](https://github.com/YamamoJuan/chatter)** · `Flutter` `Dart` `Supabase` `WebRTC`
+
+Android one-to-one messaging app with realtime chat, PostgreSQL row-level security, push notifications, and voice calls.
+
+**[Telco Health Connect](https://github.com/YamamoJuan/telco-health-connect)** · `Python` `FastAPI` `Docker`
+
+Mock third-party payment gateway exploring secure payment-processing patterns, backed by automated tests.
+
+**[FileDrop](https://github.com/YamamoJuan/filedrop)** · `Next.js` `TypeScript` `Supabase` · [Live](https://sharingfilesementara.vercel.app)
+
+Temporary file sharing: upload, share a link, delete, and automatic cleanup.
+
+---
+
+### Stack
+
+`Go` `Python` `TypeScript` `JavaScript` `Dart` `SQL`
+`Gin` `FastAPI` `Next.js` `Flutter` `Supabase` `PostgreSQL` `Redis` `Docker` `Linux`
+
+---
+
+<div align="center">
+
+Open to internships, collaborations, and technical conversations.
+
+[Email](mailto:yamamojuan@gmail.com) · [GitHub](https://github.com/YamamoJuan) · [LinkedIn](https://www.linkedin.com/in/yamamo-juan/) · [Instagram](https://instagram.com/yamamojuan)
+
+</div>
