@@ -16,6 +16,10 @@ I'm an Information Technology undergraduate with a vocational background in Comp
 
 ### Selected Work
 
+**[IsyaratIN](https://github.com/YamamoJuan/isyaratin)** · `Next.js` `TypeScript` `Supabase` `MediaPipe` · [Live](https://isyaratin.vercel.app)
+
+Indonesian Sign Language (BISINDO) learning platform with daily lessons, flashcards, quizzes, and in-browser hand-gesture practice. MIT-licensed code; the team's sign-language videos are excluded from the license.
+
 **[Kas-AI](https://github.com/YamamoJuan/kas-ai)** · `Python` `FAISS` `Streamlit`
 
 Document RAG assistant that answers questions from uploaded PDFs with grounded, page-level citations, built as a plain retrieval pipeline without LangChain.
